@@ -1,0 +1,653 @@
+/* ==========================================================================
+   TAPY FOOD BRANDING & COMPACT STRUCTURAL VARIABLES
+   ========================================================================== */
+:root {
+  --colors-primary: #1a0f05; /* Dark butcher text */
+  --colors-secondary: #7a6a54; /* Borders, labels & structural text */
+  --colors-tertiary: #ff3838; /* Neon signature crimson accent */
+  --colors-neutral: #e8dec7; /* Enhanced warm night-market background paper tone */
+  --colors-surface: #ffffff; /* Pure background cards layer */
+
+  --rounded-sm: 6px;
+  --rounded-md: 12px;
+  --rounded-lg: 20px;
+
+  --spacing-sm: 10px;
+  --spacing-md: 20px;
+  --spacing-lg: 40px;
+}
+
+/* ==========================================================================
+   GLOBAL STRUCTURE & SYSTEM RESETS
+   ========================================================================== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+html {
+  scroll-behavior: smooth;
+  background-color: var(--colors-neutral);
+}
+body {
+  background-color: var(--colors-neutral);
+  color: var(--colors-primary);
+  font-family: "DM Sans", sans-serif;
+  font-size: 1rem;
+  line-height: 1.55;
+  padding: 0 5%;
+}
+hr {
+  border: none;
+  height: 2px;
+  background-color: rgba(110, 97, 79, 0.15);
+  margin: var(--spacing-lg) 0;
+}
+
+/* ==========================================================================
+   TYPOGRAPHY SPECIFICS
+   ========================================================================== */
+.brand {
+  font-family: "Bowlby One", cursive;
+  font-size: 1.6rem;
+  font-weight: 400;
+  color: var(--colors-primary);
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+.brand-icon {
+  font-size: 1.8rem;
+}
+.heading {
+  font-family: "Bowlby One", cursive;
+  font-size: 2.8rem;
+  font-weight: 400;
+  line-height: 1.15;
+  color: var(--colors-primary);
+  letter-spacing: -0.01em;
+  margin-top: var(--spacing-sm);
+}
+@media (min-width: 992px) {
+  .heading {
+    font-size: 4rem;
+  }
+}
+.sectionTitle {
+  font-family: "Bowlby One", cursive;
+  font-size: 2.2rem;
+  font-weight: 400;
+  margin-bottom: var(--spacing-sm);
+  color: var(--colors-primary);
+  letter-spacing: -0.01em;
+}
+.label-tag {
+  font-family: "DM Sans", sans-serif;
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--colors-secondary);
+  display: inline-block;
+}
+.label-tag-center {
+  font-family: "DM Sans", sans-serif;
+  font-size: 0.8rem;
+  font-weight: 800;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--colors-tertiary);
+  display: inline-block;
+  margin-bottom: 6px;
+}
+.section-header-center {
+  text-align: center;
+  max-width: 650px;
+  margin: calc(var(--spacing-lg) * 1.5) auto var(--spacing-lg) auto;
+}
+.sectionSub {
+  color: var(--colors-secondary);
+  font-size: 1.05rem;
+}
+
+/* ==========================================================================
+   NAVIGATION HEADERS Layout
+   ========================================================================== */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: var(--spacing-md) 0;
+  border-bottom: 2px solid rgba(110, 97, 79, 0.1);
+  position: sticky;
+  top: 0;
+  background-color: var(--colors-neutral);
+  z-index: 2000;
+}
+.navlist {
+  display: flex;
+  gap: var(--spacing-lg);
+  list-style: none;
+}
+.navitem {
+  color: var(--colors-primary);
+  text-decoration: none;
+  font-size: 0.85rem;
+  font-weight: 800;
+  letter-spacing: 0.05em;
+  transition: color 0.2s ease;
+}
+.navitem:hover {
+  color: var(--colors-tertiary);
+}
+
+/* ==========================================================================
+   PREMIUM FULL BANNER HERO STYLE
+   ========================================================================== */
+.hero-banner-container {
+  margin-top: var(--spacing-lg);
+  border-radius: var(--rounded-lg);
+  border: 2px solid var(--colors-secondary);
+  background:
+    linear-gradient(
+      to right,
+      rgba(249, 245, 235, 0.96) 40%,
+      rgba(249, 245, 235, 0.75) 100%
+    ),
+    url("https://images.unsplash.com/photo-1555396273-367ea4eb4db5?auto=format&fit=crop&w=1200&q=80");
+  background-size: cover;
+  background-position: center;
+  padding: calc(var(--spacing-lg) * 2);
+  min-height: 65vh;
+  display: flex;
+  align-items: center;
+}
+.hero-wrapper {
+  display: flex;
+  width: 100%;
+  justify-content: flex-start;
+  align-items: center;
+}
+.hero-content {
+  flex: 1;
+  max-width: 700px;
+}
+.heropara {
+  font-size: 1.15rem;
+  color: var(--colors-primary);
+  margin-top: var(--spacing-md);
+}
+.hero-actions {
+  display: flex;
+  gap: var(--spacing-md);
+  margin-top: var(--spacing-lg);
+}
+
+/* ==========================================================================
+   GLOBAL UTILITY ACTION SELECTIONS (BUTTONS)
+   ========================================================================== */
+.button {
+  font-family: "DM Sans", sans-serif;
+  font-size: 0.85rem;
+  font-weight: 800;
+  letter-spacing: 0.05em;
+  cursor: pointer;
+  border: none;
+  border-radius: var(--rounded-sm);
+  transition: all 0.2s ease;
+}
+.button-nav-order {
+  background-color: var(--colors-tertiary);
+  color: #ffffff;
+  padding: 10px 20px;
+}
+.button-nav-order:hover {
+  background-color: #e02828;
+  transform: translateY(-1px);
+}
+.button-action-order {
+  background-color: var(--colors-tertiary);
+  color: #ffffff;
+  padding: 8px 16px;
+  font-size: 0.8rem;
+}
+.button-action-order:hover {
+  background-color: #e02828;
+  box-shadow: 0 4px 10px rgba(255, 56, 56, 0.2);
+}
+.button-primary {
+  background-color: var(--colors-primary);
+  color: #ffffff;
+  padding: 14px 28px;
+}
+.button-primary:hover {
+  background-color: #291d10;
+}
+.button-secondary {
+  background-color: transparent;
+  color: var(--colors-primary);
+  border: 2px solid var(--colors-primary);
+  padding: 12px 26px;
+}
+.button-secondary:hover {
+  background-color: rgba(16, 11, 5, 0.05);
+}
+
+/* Custom layout sizing for banner interaction states */
+.button-primary-banner {
+  background-color: var(--colors-tertiary);
+  color: #ffffff;
+  border-radius: var(--rounded-sm);
+  padding: 12px 24px;
+  border: 2px solid var(--colors-tertiary);
+}
+.button-primary-banner:hover {
+  background-color: #e02828;
+  border-color: #e02828;
+}
+.button-secondary-banner {
+  background-color: transparent;
+  color: var(--colors-primary);
+  border: 2px solid var(--colors-primary);
+  border-radius: var(--rounded-sm);
+  padding: 12px 24px;
+}
+.button-secondary-banner:hover {
+  background-color: rgba(26, 15, 5, 0.05);
+}
+
+/* ==========================================================================
+   MENU FILTER SELECTIONS
+   ========================================================================== */
+.filter-tabs {
+  display: flex;
+  justify-content: center;
+  gap: var(--spacing-sm);
+  margin-bottom: var(--spacing-lg);
+}
+.filter-btn {
+  background-color: var(--colors-surface);
+  border: 1px solid rgba(110, 97, 79, 0.15);
+  color: var(--colors-secondary);
+  padding: 8px 20px;
+  font-family: inherit;
+  font-weight: 700;
+  font-size: 0.9rem;
+  border-radius: 30px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+.filter-btn:hover,
+.filter-btn.active {
+  background-color: var(--colors-primary);
+  color: #ffffff;
+  border-color: var(--colors-primary);
+}
+
+/* ==========================================================================
+   GRID CORE LAYOUT & CARD ENGINE
+   ========================================================================== */
+.grid-layout {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: var(--spacing-lg);
+}
+.card {
+  background-color: var(--colors-surface);
+  border-radius: var(--rounded-md);
+  overflow: hidden;
+  border: 1px solid rgba(110, 97, 79, 0.1);
+  box-shadow: 0 6px 20px rgba(16, 11, 5, 0.03);
+  display: flex;
+  flex-direction: column;
+}
+.card-img-container {
+  position: relative;
+  width: 100%;
+  height: 200px;
+  background-color: #eee;
+}
+.card-img-container img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* Badge Layout primitives */
+.badge {
+  position: absolute;
+  top: 12px;
+  left: 12px;
+  font-size: 0.7rem;
+  font-weight: 800;
+  padding: 4px 10px;
+  border-radius: 4px;
+  letter-spacing: 0.05em;
+  color: #ffffff;
+}
+.badge-bestseller {
+  background-color: var(--colors-tertiary);
+}
+.badge-popular {
+  background-color: #ff9f43;
+}
+.badge-healthy {
+  background-color: #10ac84;
+}
+.badge-new {
+  background-color: #54a0ff;
+}
+.badge-featured {
+  background-color: var(--colors-primary);
+}
+.badge-top-rated {
+  background-color: #05c46b;
+}
+
+/* Structural Card text formatting */
+.food-card h3,
+.restaurant-card h3 {
+  font-family: "Bowlby One", cursive;
+  font-size: 1.15rem;
+  font-weight: 400;
+  padding: 0 var(--spacing-md);
+  margin-bottom: 6px;
+}
+.food-card p,
+.restaurant-card p {
+  font-size: 0.9rem;
+  color: var(--colors-secondary);
+  padding: 0 var(--spacing-md) var(--spacing-md) var(--spacing-md);
+  flex-grow: 1;
+}
+
+/* Meta arrays rows inside cards */
+.card-meta-row {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: var(--spacing-md) var(--spacing-md) 8px var(--spacing-md);
+  font-size: 0.8rem;
+  font-weight: 700;
+}
+.card-rating {
+  color: #ff9f43;
+}
+.card-tag {
+  color: var(--colors-secondary);
+  letter-spacing: 0.05em;
+}
+.card-time {
+  color: var(--colors-secondary);
+  margin-left: auto;
+}
+
+.card-action-price-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: var(--spacing-md);
+  border-top: 1px solid rgba(110, 97, 79, 0.06);
+  background-color: #fafbfc;
+}
+.price-box {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+.current-price {
+  font-size: 1.15rem;
+  font-weight: 800;
+  color: var(--colors-primary);
+}
+.old-price {
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: #a09688;
+  text-decoration: line-through;
+}
+
+/* Restaurant specialized parameters */
+.restaurant-title-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: var(--spacing-md) var(--spacing-md) 4px var(--spacing-md);
+}
+.restaurant-title-row h3 {
+  padding: 0;
+  margin: 0;
+}
+.restaurant-meta-pills {
+  display: flex;
+  gap: 8px;
+  font-size: 0.8rem;
+  font-weight: 600;
+  color: var(--colors-secondary);
+  padding: 0 var(--spacing-md) var(--spacing-md) var(--spacing-md);
+}
+.restaurant-cuisine-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  padding: 0 var(--spacing-md) var(--spacing-md) var(--spacing-md);
+}
+.cuisine-pill {
+  background-color: #f0ecdf;
+  font-size: 0.7rem;
+  font-weight: 800;
+  padding: 3px 8px;
+  border-radius: 4px;
+  color: var(--colors-secondary);
+}
+
+/* ==========================================================================
+   WORKFLOW STEPS LAYOUT
+   ========================================================================== */
+.workflow-section,
+.testimonials-section {
+  padding: var(--spacing-lg) 0;
+}
+.steps-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: var(--spacing-md);
+}
+.step-item {
+  background-color: var(--colors-surface);
+  border-radius: var(--rounded-md);
+  padding: var(--spacing-lg) var(--spacing-md);
+  border: 1px solid rgba(110, 97, 79, 0.08);
+  position: relative;
+}
+.step-number {
+  font-family: "Bowlby One", cursive;
+  font-size: 2.2rem;
+  color: rgba(255, 56, 56, 0.15);
+  margin-bottom: 8px;
+}
+.step-item h4 {
+  font-size: 1.1rem;
+  font-weight: 800;
+  margin-bottom: 6px;
+}
+.step-item p {
+  color: var(--colors-secondary);
+  font-size: 0.9rem;
+}
+
+/* ==========================================================================
+   TESTIMONIALS STRUCTURE
+   ========================================================================== */
+.testimonials-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+  gap: var(--spacing-md);
+}
+.testimonial-card {
+  background-color: var(--colors-surface);
+  border-radius: var(--rounded-md);
+  padding: var(--spacing-lg);
+  border: 1px solid rgba(110, 97, 79, 0.08);
+}
+.stars-row {
+  color: #ff9f43;
+  margin-bottom: var(--spacing-sm);
+}
+.testimonial-card p {
+  font-size: 1rem;
+  font-style: italic;
+  color: var(--colors-primary);
+  margin-bottom: var(--spacing-md);
+}
+.user-info {
+  display: flex;
+  flex-direction: column;
+}
+.user-info strong {
+  font-size: 0.95rem;
+}
+.user-info span {
+  font-size: 0.8rem;
+  color: var(--colors-secondary);
+}
+
+/* ==========================================================================
+   CONTACT / APP BLOCK ENGINE
+   ========================================================================== */
+.contact-section {
+  padding: calc(var(--spacing-lg) * 1.5) 0;
+}
+.contact-container {
+  background-color: #fff2f2;
+  border-radius: var(--rounded-lg);
+  padding: var(--spacing-lg);
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: var(--spacing-lg);
+  align-items: center;
+  border: 2px solid var(--colors-primary);
+}
+.contact-info-block h2 {
+  font-family: "Bowlby One", cursive;
+  font-size: 2.2rem;
+  margin-bottom: var(--spacing-sm);
+}
+.contact-info-block p {
+  color: var(--colors-secondary);
+  margin-bottom: var(--spacing-md);
+}
+.contact-meta-lines {
+  margin-bottom: var(--spacing-lg);
+  font-size: 0.9rem;
+  font-weight: 700;
+}
+.contact-meta-lines p {
+  margin-bottom: 6px;
+  color: var(--colors-primary);
+}
+.cta-buttons-row {
+  display: flex;
+  gap: 12px;
+}
+.contact-form-block {
+  background-color: var(--colors-surface);
+  border-radius: var(--rounded-md);
+  padding: var(--spacing-lg);
+  border: 1px solid rgba(110, 97, 79, 0.1);
+}
+.form-group {
+  margin-bottom: var(--spacing-md);
+}
+.form-group label {
+  display: block;
+  font-size: 0.75rem;
+  font-weight: 800;
+  letter-spacing: 0.05em;
+  margin-bottom: 6px;
+}
+.form-group input,
+.form-group textarea {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid rgba(110, 97, 79, 0.2);
+  border-radius: var(--rounded-sm);
+  font-family: inherit;
+  font-size: 0.95rem;
+  background-color: #fafbfc;
+}
+.form-group input:focus,
+.form-group textarea:focus {
+  outline: none;
+  border-color: var(--colors-tertiary);
+}
+.form-submit-btn {
+  width: 100%;
+}
+
+/* ==========================================================================
+   FOOTER TERMINALS
+   ========================================================================== */
+.main-footer {
+  padding: var(--spacing-lg) 0 var(--spacing-md) 0;
+  border-top: 1px solid rgba(110, 97, 79, 0.15);
+  margin-top: var(--spacing-lg);
+}
+.main-footer h3 {
+  font-family: "Bowlby One", cursive;
+  font-size: 1.4rem;
+  margin-bottom: var(--spacing-sm);
+}
+.footer-top {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: var(--spacing-lg);
+  margin-bottom: var(--spacing-lg);
+}
+.footer-brand-side {
+  flex: 1;
+  min-width: 280px;
+  max-width: 400px;
+}
+.footer-brand-side p {
+  color: var(--colors-secondary);
+  font-size: 0.9rem;
+  margin-bottom: var(--spacing-md);
+}
+.social-icons {
+  display: flex;
+  gap: 12px;
+}
+.social-icons a {
+  text-decoration: none;
+  font-size: 1.2rem;
+}
+.footer-links-column {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+.footer-links-column h4 {
+  font-size: 0.8rem;
+  font-weight: 800;
+  letter-spacing: 0.05em;
+  color: var(--colors-primary);
+  margin-bottom: 6px;
+}
+.footer-links-column a {
+  color: var(--colors-secondary);
+  text-decoration: none;
+  font-size: 0.9rem;
+  font-weight: 600;
+}
+.footer-links-column a:hover {
+  color: var(--colors-tertiary);
+}
+.footer-bottom {
+  text-align: center;
+  font-size: 0.85rem;
+  color: var(--colors-secondary);
+  padding-top: var(--spacing-md);
+  border-top: 1px solid rgba(110, 97, 79, 0.05);
+}

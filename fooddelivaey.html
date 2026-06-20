@@ -1,0 +1,511 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Tapy Food — Night-Market Flavors Delivered</title>
+    <link rel="stylesheet" href="styles.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Bowlby+One&family=DM+Sans:ital,opsz,wght=0,9..40,100..1000;1,9..40,100..1000&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <nav id="home" class="navbar">
+      <div class="brand"><span class="brand-icon">🍓</span> TAPY Food</div>
+      <ul class="navlist">
+        <li class="listitem"><a class="navitem" href="#home">HOME</a></li>
+        <li class="listitem"><a class="navitem" href="#about">ABOUT</a></li>
+        <li class="listitem"><a class="navitem" href="#menu">MENU</a></li>
+        <li class="listitem">
+          <a class="navitem" href="#restaurants">RESTAURANTS</a>
+        </li>
+        <li class="listitem"><a class="navitem" href="#contact">CONTACT</a></li>
+      </ul>
+      <button class="button button-nav-order" type="button">ORDER NOW</button>
+    </nav>
+
+    <header id="about" class="header hero-banner-container">
+      <div class="hero-wrapper">
+        <div class="hero-content">
+          <span class="label-tag">🔥 Now Serving Nationwide</span>
+          <h1 class="heading">We Bring The Street To You</h1>
+          <p class="heropara">
+            Experience the ultimate culinary convenience with Tappy Food. We
+            connect you with the finest local eateries, high-end restaurants,
+            and everyday neighborhood gems. From sizzling street-side tacos to
+            exquisite fine dining, track your feast in real-time.
+          </p>
+          <div class="hero-actions">
+            <button class="button button-primary-banner" type="button">
+              Order Now
+            </button>
+            <button class="button button-secondary-banner" type="button">
+              Explore Offers
+            </button>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <section id="menu" class="section-container menu-section">
+      <div class="section-header-center">
+        <span class="label-tag-center">OUR MENU</span>
+        <h2 class="sectionTitle">Best Sellers This Week</h2>
+        <p class="sectionSub">
+          The dishes people can't stop ordering. Freshly prepared, beautifully
+          packed, delivered fast.
+        </p>
+      </div>
+
+      <div class="filter-tabs">
+        <button class="filter-btn active">All</button>
+        <button class="filter-btn">Pizza</button>
+        <button class="filter-btn">Asian</button>
+        <button class="filter-btn">Healthy</button>
+        <button class="filter-btn">Burgers</button>
+      </div>
+
+      <div class="grid-layout food-grid">
+        <div class="card food-card">
+          <div class="card-img-container">
+            <span class="badge badge-bestseller">BEST SELLER</span>
+            <img
+              src="https://images.unsplash.com/photo-1513104890138-7c749659a591?auto=format&fit=crop&w=600&q=80"
+              alt="Classic Margherita Pizza"
+            />
+          </div>
+          <div class="card-meta-row">
+            <span class="card-rating">⭐ 4.9</span>
+            <span class="card-tag">ITALIAN</span>
+            <span class="card-time">⏱️ 20 min</span>
+          </div>
+          <h3>Classic Margherita Pizza</h3>
+          <p>
+            Fresh tomatoes, creamy mozzarella, fragrant basil, and a drizzle of
+            olive oil on our signature crust.
+          </p>
+          <div class="card-action-price-row">
+            <div class="price-box">
+              <span class="current-price">₹299</span>
+              <span class="old-price">₹399</span>
+            </div>
+            <button class="button button-action-order" type="button">
+              ORDER NOW
+            </button>
+          </div>
+        </div>
+
+        <div class="card food-card">
+          <div class="card-img-container">
+            <span class="badge badge-popular">POPULAR</span>
+            <img
+              src="https://images.unsplash.com/photo-1565557623262-b51c2513a641?auto=format&fit=crop&w=600&q=80"
+              alt="Chicken Tikka Masala"
+            />
+          </div>
+          <div class="card-meta-row">
+            <span class="card-rating">⭐ 4.8</span>
+            <span class="card-tag">INDIAN</span>
+            <span class="card-time">⏱️ 30 min</span>
+          </div>
+          <h3>Chicken Tikka Masala</h3>
+          <p>
+            Tender chunks of grilled chicken enveloped in a rich, creamy, and
+            mildly spiced tomato sauce.
+          </p>
+          <div class="card-action-price-row">
+            <div class="price-box">
+              <span class="current-price">₹349</span>
+              <span class="old-price">₹449</span>
+            </div>
+            <button class="button button-action-order" type="button">
+              ORDER NOW
+            </button>
+          </div>
+        </div>
+
+        <div class="card food-card">
+          <div class="card-img-container">
+            <img
+              src="https://images.unsplash.com/photo-1579871494447-9811cf80d66c?auto=format&fit=crop&w=600&q=80"
+              alt="Spicy Tuna Sushi Roll"
+            />
+          </div>
+          <div class="card-meta-row">
+            <span class="card-rating">⭐ 4.7</span>
+            <span class="card-tag">JAPANESE</span>
+            <span class="card-time">⏱️ 25 min</span>
+          </div>
+          <h3>Spicy Tuna Sushi Roll</h3>
+          <p>
+            Fresh yellowfin tuna mixed with spicy mayo, rolled with crisp
+            cucumber, and topped with toasted sesame seeds.
+          </p>
+          <div class="card-action-price-row">
+            <div class="price-box">
+              <span class="current-price">₹499</span>
+            </div>
+            <button class="button button-action-order" type="button">
+              ORDER NOW
+            </button>
+          </div>
+        </div>
+
+        <div class="card food-card">
+          <div class="card-img-container">
+            <span class="badge badge-healthy">HEALTHY</span>
+            <img
+              src="https://images.unsplash.com/photo-1512621776951-a57141f2eefd?auto=format&fit=crop&w=600&q=80"
+              alt="Avocado Quinoa Bowl"
+            />
+          </div>
+          <div class="card-meta-row">
+            <span class="card-rating">⭐ 4.8</span>
+            <span class="card-tag">VEGAN</span>
+            <span class="card-time">⏱️ 15 min</span>
+          </div>
+          <h3>Avocado Quinoa Bowl</h3>
+          <p>
+            A nutritious mix of quinoa, sliced avocado, black beans, roasted
+            corn, and a zesty lime dressing.
+          </p>
+          <div class="card-action-price-row">
+            <div class="price-box">
+              <span class="current-price">₹249</span>
+            </div>
+            <button class="button button-action-order" type="button">
+              ORDER NOW
+            </button>
+          </div>
+        </div>
+
+        <div class="card food-card">
+          <div class="card-img-container">
+            <span class="badge badge-new">NEW</span>
+            <img
+              src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?auto=format&fit=crop&w=600&q=80"
+              alt="Smoked Street Burger"
+            />
+          </div>
+          <div class="card-meta-row">
+            <span class="card-rating">⭐ 4.9</span>
+            <span class="card-tag">AMERICAN</span>
+            <span class="card-time">⏱️ 18 min</span>
+          </div>
+          <h3>Smoked Street Burger</h3>
+          <p>
+            Double-stacked Angus patty with smoked cheddar, caramelized onions,
+            crispy bacon, and house BBQ sauce.
+          </p>
+          <div class="card-action-price-row">
+            <div class="price-box">
+              <span class="current-price">₹199</span>
+              <span class="old-price">₹279</span>
+            </div>
+            <button class="button button-action-order" type="button">
+              ORDER NOW
+            </button>
+          </div>
+        </div>
+
+        <div class="card food-card">
+          <div class="card-img-container">
+            <img
+              src="https://images.unsplash.com/photo-1565299585323-38d6b0865b47?auto=format&fit=crop&w=600&q=80"
+              alt="Street Tacos Trio"
+            />
+          </div>
+          <div class="card-meta-row">
+            <span class="card-rating">⭐ 4.6</span>
+            <span class="card-tag">MEXICAN</span>
+            <span class="card-time">⏱️ 22 min</span>
+          </div>
+          <h3>Street Tacos Trio</h3>
+          <p>
+            Three authentic soft corn tortillas loaded with carne asada, fresh
+            diced onions, cilantro, and lime.
+          </p>
+          <div class="card-action-price-row">
+            <div class="price-box">
+              <span class="current-price">₹179</span>
+            </div>
+            <button class="button button-action-order" type="button">
+              ORDER NOW
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="restaurants" class="section-container restaurants-section">
+      <div class="section-header-center">
+        <span class="label-tag-center">PARTNER RESTAURANTS</span>
+        <h2 class="sectionTitle">Best Restaurants Near You</h2>
+        <p class="sectionSub">
+          Handpicked restaurants known for their quality, flavor, and
+          consistency. Your next favorite meal is here.
+        </p>
+      </div>
+
+      <div class="grid-layout restaurant-grid">
+        <div class="card restaurant-card">
+          <div class="card-img-container">
+            <span class="badge badge-featured">FEATURED</span>
+            <img
+              src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=600&q=80"
+              alt="The Spice Route"
+            />
+          </div>
+          <div class="restaurant-title-row">
+            <h3>The Spice Route</h3>
+            <span class="card-rating">⭐ 4.8</span>
+          </div>
+          <div class="restaurant-meta-pills">
+            <span>⏱️ 25-35 min</span>
+            <span>•</span>
+            <span>🛵 Free delivery</span>
+          </div>
+          <p>
+            Authentic Indian spices and traditional recipes passed down through
+            generations. Known for incredible curries and tandoori specialties.
+          </p>
+          <div class="restaurant-cuisine-tags">
+            <span class="cuisine-pill">INDIAN</span>
+            <span class="cuisine-pill">CURRY</span>
+            <span class="cuisine-pill">TANDOORI</span>
+          </div>
+        </div>
+
+        <div class="card restaurant-card">
+          <div class="card-img-container">
+            <img
+              src="https://images.unsplash.com/photo-1555396273-367ea4eb4db5?auto=format&fit=crop&w=600&q=80"
+              alt="Luigi's Italian Kitchen"
+            />
+          </div>
+          <div class="restaurant-title-row">
+            <h3>Luigi's Italian Kitchen</h3>
+            <span class="card-rating">⭐ 4.7</span>
+          </div>
+          <div class="restaurant-meta-pills">
+            <span>⏱️ 20-30 min</span>
+            <span>•</span>
+            <span>🛵 ₹49 delivery</span>
+          </div>
+          <p>
+            Wood-fired pizzas, handmade pasta, and the most delightful tiramisu
+            in town. Perfect for date night at home.
+          </p>
+          <div class="restaurant-cuisine-tags">
+            <span class="cuisine-pill">ITALIAN</span>
+            <span class="cuisine-pill">PIZZA</span>
+            <span class="cuisine-pill">PASTA</span>
+          </div>
+        </div>
+
+        <div class="card restaurant-card">
+          <div class="card-img-container">
+            <span class="badge badge-top-rated">TOP RATED</span>
+            <img
+              src="https://images.unsplash.com/photo-1569718212165-3a8278d5f624?auto=format&fit=crop&w=600&q=80"
+              alt="Tokyo Sushi Bar"
+            />
+          </div>
+          <div class="restaurant-title-row">
+            <h3>Tokyo Sushi Bar</h3>
+            <span class="card-rating">⭐ 4.9</span>
+          </div>
+          <div class="restaurant-meta-pills">
+            <span>⏱️ 15-25 min</span>
+            <span>•</span>
+            <span>🛵 Free delivery</span>
+          </div>
+          <p>
+            Freshly rolled sushi, flavorful ramen bowls, and a variety of
+            sashimi. Highest quality ingredients imported directly from Japan.
+          </p>
+          <div class="restaurant-cuisine-tags">
+            <span class="cuisine-pill">JAPANESE</span>
+            <span class="cuisine-pill">SUSHI</span>
+            <span class="cuisine-pill">RAMEN</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-container workflow-section">
+      <div class="section-header-center">
+        <span class="label-tag-center">HOW IT WORKS</span>
+        <h2 class="sectionTitle">Order In 4 Easy Steps</h2>
+        <p class="sectionSub">
+          From browsing to biting — your meal is just four simple steps away.
+        </p>
+      </div>
+
+      <div class="steps-container">
+        <div class="step-item">
+          <div class="step-number">01</div>
+          <h4>Choose Location</h4>
+          <p>
+            Share your delivery address and we'll show the best options nearby.
+          </p>
+        </div>
+        <div class="step-item">
+          <div class="step-number">02</div>
+          <h4>Pick Your Meal</h4>
+          <p>Browse menus, check reviews, and pick from hundreds of dishes.</p>
+        </div>
+        <div class="step-item">
+          <div class="step-number">03</div>
+          <h4>Pay Securely</h4>
+          <p>Pay online securely with multiple safe checkout methods.</p>
+        </div>
+        <div class="step-item">
+          <div class="step-number">04</div>
+          <h4>Enjoy Your Food</h4>
+          <p>
+            Track your delivery rider and enjoy your hot, fresh meal layout.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-container testimonials-section">
+      <div class="section-header-center">
+        <span class="label-tag-center">TESTIMONIALS</span>
+        <h2 class="sectionTitle">What Our Customers Say</h2>
+        <p class="sectionSub">
+          Join thousands of food lovers who trust TAPY Food for their daily
+          meals.
+        </p>
+      </div>
+
+      <div class="testimonials-grid">
+        <div class="testimonial-card">
+          <div class="stars-row">⭐⭐⭐⭐⭐</div>
+          <p>
+            "TAPY Food has completely changed my dinner routine. The food
+            arrives so fast and it's always piping hot. The Smoked Street Burger
+            is absolutely addictive!"
+          </p>
+          <div class="user-info">
+            <strong>Priya Sharma</strong>
+            <span>Food Blogger</span>
+          </div>
+        </div>
+
+        <div class="testimonial-card">
+          <div class="stars-row">⭐⭐⭐⭐⭐</div>
+          <p>
+            "The restaurant selection is incredible. I discovered Tokyo Sushi
+            Bar through TAPY and it's now my go-to choice on a Friday night. The
+            tracking feature is super handy."
+          </p>
+          <div class="user-info">
+            <strong>Arjun Patel</strong>
+            <span>Software Engineer</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="contact-section">
+      <div class="contact-container">
+        <div class="contact-info-block">
+          <h2>Hungry? Let's Fix It.</h2>
+          <p>
+            Download the app or input your details to get custom
+            recommendations, local delivery credits, and restaurant codes direct
+            to your email inbox.
+          </p>
+          <div class="contact-meta-lines">
+            <p>📧 Email: hello@tapyfood.com</p>
+            <p>📞 Phone: +91 98765 43210</p>
+            <p>
+              📍 Address: 42 Street Food Lane, Flavor District, Bangalore 560001
+            </p>
+          </div>
+          <div class="cta-buttons-row">
+            <button class="button button-primary">DOWNLOAD APP</button>
+            <button class="button button-secondary">LEARN MORE</button>
+          </div>
+        </div>
+
+        <div class="contact-form-block">
+          <form action="#" method="POST" class="contact-form">
+            <div class="form-group">
+              <label for="email">EMAIL ADDRESS</label>
+              <input
+                type="email"
+                id="email"
+                placeholder="john@example.com"
+                required
+              />
+            </div>
+            <div class="form-group">
+              <label for="mobile">PHONE NUMBER</label>
+              <input
+                type="tel"
+                id="mobile"
+                placeholder="+91 99999 99999"
+                required
+              />
+            </div>
+            <div class="form-group">
+              <label for="message">MESSAGE</label>
+              <textarea
+                id="message"
+                rows="3"
+                placeholder="Tell us what's on your mind..."
+              ></textarea>
+            </div>
+            <button class="button button-primary form-submit-btn" type="submit">
+              SEND MESSAGE
+            </button>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <footer class="main-footer">
+      <div class="footer-top">
+        <div class="footer-brand-side">
+          <h3>TAPY Food</h3>
+          <p>
+            Delivering the city's best street food and gourmet flavors right to
+            your doorstep. Fresh, fast, and always delicious.
+          </p>
+          <div class="social-icons">
+            <a href="#">🌐</a>
+            <a href="#">📸</a>
+            <a href="#">🐦</a>
+            <a href="#">💼</a>
+          </div>
+        </div>
+        <div class="footer-links-column">
+          <h4>COMPANY</h4>
+          <a href="#">About Us</a>
+          <a href="#">Careers</a>
+          <a href="#">Our Blog</a>
+          <a href="#">Press Kit</a>
+        </div>
+        <div class="footer-links-column">
+          <h4>SUPPORT</h4>
+          <a href="#">Help Center</a>
+          <a href="#">Safety Center</a>
+          <a href="#">Refund Policies</a>
+          <a href="#">Contact Support</a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>
+          &copy; 2026 TAPY Food Technologies India Pvt. Ltd. All Rights
+          Reserved.
+        </p>
+      </div>
+    </footer>
+  </body>
+</html>
